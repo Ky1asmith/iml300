@@ -358,6 +358,7 @@ background-color: gray;
 #img3{
     display:grid;
     height:300px;
+    padding-top: 30px;
 }
 #img4{
     display:gird;
