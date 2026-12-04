@@ -131,13 +131,3 @@ $(document).ready(function () {
         $("#my-special-div10").draggable();
     });   
 });
-$(document).ready(function () {
-    $(function () {
-        $("#my-special-div11").draggable();
-    });   
-});
-$(document).ready(function () {
-    $(function () {
-        $("#my-special-div12").draggable();
-    });   
-});

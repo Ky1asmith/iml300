@@ -1,5 +1,5 @@
 body{
-    background: black;
+    background: white;
     font-family: "Gasoek One";
     cursor: pointer;
 }
@@ -10,7 +10,7 @@ body{
     left:0;
     width: 100%;
     height: 100vh;
-    background-color: black;
+    background-color: white;
     z-index: 200;
     text-align: center;
     line-height: 90vh;
@@ -58,8 +58,8 @@ body{
 display: flex;
 justify-content: center;
 font-size: 50px;
-
 }
+
 nav {
     position: absolute;
     top: 0;
@@ -230,7 +230,7 @@ button{
 	padding: 0.5rem;
 	margin-bottom: 1rem;
 	border-radius: 5px;
-    color:white;
+    color:black;
 }
 
 button:hover{
@@ -243,82 +243,118 @@ background-color: gray;
 }
 
 #about-text{
-    color:white;
+    color:black;
     margin-left: 30px;
     margin-right: 20px;
     line-height: 3;
 }
 
 #history-text{
-    color:white;
+    color:black;
+    line-height: 2;
+}
+
+summary{
+    color:black;
 }
 
 #resources-text{
-    color:white;
-}
-#remebering-text{
-    color:white;
-}
-#remebering-text2{
-    color:white;
-}
-#remebering-text3{
-    color:white;
-}
-#remebering-text4{
-    color:white;
-}
-#remebering-text5{
-    color:white;
-}
-#remebering-text6{
-    color:white;
-}
-#remebering-text7{
-    color:white;
+    color:black;
 }
 
+#remebering-text1{
+    color:black;
+    font-size: 12px;
+    
+}
+#remebering-text2{
+    color:black;
+     font-size: 12px;
+}
+#remebering-text3{
+    color:black;
+     font-size: 12px;
+}
+#remebering-text4{
+    color:black;
+     font-size: 12px;
+}
+#remebering-text5{
+    color:black;
+     font-size: 12px;
+}
+#remebering-text6{
+    color:black;
+     font-size: 12px;
+}
+#remebering-text7{
+    color:black;
+     font-size: 12px;
+}
+
+.row-2{
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+}
+
+.rowtext{
+    display:flex;
+    gap:12px;
+}
+
+.albert{
+padding-left: 4.7%;
+}
+
+.george{
+padding-left: 4.7%;
+}
+
+.brown{
+padding-left: 2.5%;
+}
+
+.kuwasi{
+padding-left: 5.8%
+}
+.mutulu{
+padding-left: 3.5%;
+}
 #image1 {
     width: 150px;
     height: 150px;
-    border-radius: 50%;
     transition: width 2s, height 2s;
 }
 #image2 {
     width: 150px;
     height: 150px;
-    border-radius: 50%;
     transition: width 2s, height 2s;
 }
 
 #image3 {
     width: 150px;
     height: 150px;
-    border-radius: 50%;
     transition: width 2s, height 2s;
 }
 #image4 {
     width: 150px;
     height: 150px;
-    border-radius: 50%;
     transition: width 2s, height 2s;
 }
 #image5 {
     width: 150px;
     height: 150px;
-    border-radius: 50%;
     transition: width 2s, height 2s;
 }
 #image6 {
     width: 150px;
     height: 150px;
-    border-radius: 50%;
     transition: width 2s, height 2s;
 }
 #image7 {
     width: 150px;
     height: 150px;
-    border-radius: 50%;
     transition: width 2s, height 2s;
 }
 .bigger {
@@ -328,74 +364,67 @@ background-color: gray;
     transition: width 2s, height 2s;
 }
 
-#corkboard{
-    display:flex;
-    height:700px;
-    margin-left: 120px;
-    margin-right:20px;
+#wall{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    height:525px;
+    
+   
 }
 
 .row{
     display:flex;
-    align-content: center;
-    padding-right: 50px;
-}
-.row2{
-    display:flex;
-    align-content: center;
-    padding-right: 50px;
+    flex-direction: row;
+    margin:0%;
 }
 #img1{
-   display:grid;
-    height:300px;
+    height:200px;
     padding-top: 30px;
 }
 #img2{
-    display:grid;
-    height:300px;
+    height:200px;
     padding-top: 30px;
+    object-fit: cover;
+
 }
 #img3{
-    display:grid;
-    height:300px;
+    height:200px;
     padding-top: 30px;
+    object-fit: cover;
 }
 #img4{
-    display:gird;
-    height:300px;
+    height:200px;
     padding-top: 30px;
+    object-fit: cover;
 }
 #img5{
-    height:300px;
+    height:200px;
     padding-top: 30px;
+    object-fit: cover;
 }
 #img6{
-    height:300px;
+    height:200px;
     padding-top: 30px;
+    object-fit: cover;
 }
 #img7{
-    height:300px;
+    height:200px;
     padding-top: 30px;
+    object-fit: cover;
 }
 #img8{
-    height:300px;
+    height:200px;
     padding-top: 30px;
+    object-fit: cover;
 }
 #img9{
-    height:300px;
+    height:200px;
     padding-top: 30px;
+    object-fit: cover;
 }
 #img10{
-    height:300px;
+    height:200px;
     padding-top: 30px;
+    object-fit: cover;
 }
-#img11{
-    height:300px;
-    padding-top: 30px;
-}
-
-#img12{
-    height:300px;
-    padding-top: 30px;
-}
-
