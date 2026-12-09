@@ -366,4 +366,10 @@ transition: filter 0.5s ease 1s;
 .theater-before:hover{
 filter: blur(5px);  
 }
-
+.theater-after{
+  width: 1000px;
+  height:500px;
+}
+a{
+  color:white;
+}

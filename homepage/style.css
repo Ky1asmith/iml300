@@ -1,7 +1,8 @@
 body {
-    background-color: saddlebrown;
+    background-color: darkred;
     position:relative;
     margin: auto;
+    font-family: "Special Elite", system-ui;
 }
 h1{
     display: flex;
@@ -59,4 +60,50 @@ transition: 300ms ease-in-out;
 #p2{
     font-size: 20px;
     
+}
+.frames{
+    display:grid;
+    align-content: center;
+    justify-content: center;
+    font-size: 20px; 
+}
+a{
+    color: black;
+}
+#home{
+    display:flex;
+    position: fixed;
+    top: 50px;
+    right: 40px;
+    color: black;
+}
+.header-links{
+ display:flex;
+position: fixed;
+top:0;
+right: 10px;
+gap:10px;
+color:darkgreen;
+}
+
+.exercises-page{
+    background-image: url(assests/paper.jpg);
+    width: max-content;
+    height: max-content;
+}
+.presentation-page{
+    background-image: url(assests/paper.jpg);
+}
+.vibecoding-page{
+    background-image: url(assests/paper.jpg);
+    width: fit-content;
+    height: fit-content;
+}
+.projects-page{
+    background-image: url(assests/paper.jpg);
+}
+.vibe-coding-links{
+display: grid;
+width:1000px;
+gap: 30px
 }
