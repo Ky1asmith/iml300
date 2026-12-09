@@ -57,9 +57,17 @@ transition: 300ms ease-in-out;
 .vibe-coding:hover{
     transform: scale(1.3);
 }
-#p2{
+#p1{
+    background-color: darkred;
     font-size: 20px;
-    
+}
+#p2{
+    background-color: darkred;
+    font-size: 20px;
+}
+#p3{
+    background-color: darkred;
+    font-size:20px;
 }
 .frames{
     display:grid;
@@ -106,4 +114,94 @@ color:darkgreen;
 display: grid;
 width:1000px;
 gap: 30px
+}
+.presentation-text{
+    display:flex;
+    justify-content: center;
+    size: 100px;
+    font-size: larger;
+    font:bold;
+}
+.presentation-thumb-container{
+display:flex;
+    justify-content: center;
+height:500px; 
+}
+.project2-thumb-container{
+display:flex;
+    justify-content: center;
+height:300px;
+}
+.project3-thumb-container{
+display:flex;
+    justify-content: center;
+height:300px;
+}
+.project-1{
+  display:flex;
+    justify-content: center;
+}
+
+.vc1-thumb-container{
+    display:grid;
+    gap:10px
+}
+.vc2-thumb-container{
+    display:grid;
+    gap:10px
+}
+.vc3-thumb-container{
+    display:grid;
+    gap:10px
+}
+.vc4-thumb-container{
+    display:grid;
+    gap:10px
+}
+.vc5-thumb-container{
+    display:grid;
+    gap:10px
+}
+.vc6-thumb-container{
+    display:grid;
+    gap:10px
+}
+.vc7-thumb-container{
+    display:grid;
+    gap:10px
+}
+.vc8-thumb-container{
+    display:grid;
+    gap:10px
+}
+.vc9-thumb-container{
+    display:grid;
+    gap:10px;
+}
+.vc1-thumb-image{
+    height:300px;
+}
+.vc2-thumb-image{
+    height:300px;
+}
+.vc3-thumb-image{
+    height:300px;
+}
+.vc4-thumb-image{
+    height:300px;
+}
+.vc5-thumb-image{
+    height:300px;
+}
+.vc6-thumb-image{
+    height:300px;
+}
+.vc7-thumb-image{
+    height:300px;
+}
+.vc8-thumb-image{
+    height:300px;
+}
+.vc9-thumb-image{
+    height:300px;
 }
